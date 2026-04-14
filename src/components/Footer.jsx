@@ -4,9 +4,10 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="text-sm text-white/80 text-center sm:text-left">
           Developed & maintained by{" "}
-          <strong className="text-[#E8CF4D]">D-code</strong> &{" "}
-          <strong className="text-[#4CB056]">Dayanidhi</strong> © 2025. All
-          rights reserved.
+          <strong className="text-[#E8CF4D]">Dayanidhi N</strong>
+          <strong className="text-[#4CB056]">
+            © 2025. All rights reserved.
+          </strong>
         </p>
 
         <p className="text-sm text-white/60 text-center sm:text-right">

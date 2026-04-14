@@ -14,6 +14,8 @@ const loadFavouritesLocals = () => {
 };
 
 export const FavouriteProvider = ({ children }) => {
+
+  
   const [favourites, setfavourites] = useState(loadFavouritesLocals);
 
   useEffect(() => {

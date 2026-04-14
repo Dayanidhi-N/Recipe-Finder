@@ -10,7 +10,7 @@ const Favourites = () => {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 min-h-screen">
       {/* Page Header */}
       <div className="mb-14 text-center">
-        <h1 className="text-3xl md:text-4xl font-bold text-[#4CB056] tracking-tight flex items-center justify-center gap-2">
+        <h1 className="text- md:text-4xl font-bold text-[#4CB056] tracking-tight flex items-center justify-center gap-2">
           <AiFillHeart className="text-[#E8CF4D]" />
           Favourite Meals
         </h1>
